@@ -1,3 +1,5 @@
-samosa-15
+samosa-10
 tea-10
 sandwich-30
+coffee-25
+veg puff-20
